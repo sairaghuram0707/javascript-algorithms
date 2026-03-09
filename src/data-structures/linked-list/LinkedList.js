@@ -12,6 +12,8 @@ export default class LinkedList {
     /** @var LinkedListNode */
     this.tail = null;
 
+    // sdfsdf
+
     this.compare = new Comparator(comparatorFunction);
   }
 
